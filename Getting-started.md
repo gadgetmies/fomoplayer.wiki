@@ -1,5 +1,16 @@
 This page documents the basic features in the app to help you get started. It is very likely that the screenshots on this page will get outdated. If you spot an old screenshot or some other issue with the instructions, please [open an issue](https://github.com/gadgetmies/fomoplayer/issues/new).
 
+## Contents
+- [Following artists, labels and playlists](#following-artists--labels-and-playlists)
+  * [Following artists and labels](#following-artists-and-labels)
+  * [Following playlists](#following-playlists)
+    + [Following Bandcamp tags](#following-bandcamp-tags)
+    + [Following Beatport pages](#following-beatport-pages)
+    + [Following Spotify playlists](#following-spotify-playlists)
+- [Sort order of tracks](#sort-order-of-tracks)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 # Following artists, labels and playlists
 
 The first thing to do in the app is to find something to follow. To do this, navigate to the first page ("Follows") in settings by clicking the burger menu icon (☰) in the top left corner of the screen:
