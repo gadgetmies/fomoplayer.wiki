@@ -37,7 +37,7 @@ To get started with Fomo Player, follow these steps:
 ## Main Features
 
 ### 1. Track Preview and History
-Fomo Player offers the convenience of listening to short track previews and maintains a history of your listened tracks.
+Fomo Player offers the convenience of listening to short track previews and maintains a history of your listened tracks. Additionally, the service provides multiple previews for tracks, including some that may contain the entire track. This gives you a better understanding of the music you're interested in.
 
 ### 2. Supported Music Sources
 Fomo Player supports music from the following sources:
@@ -114,6 +114,9 @@ Fomo Player seamlessly integrates with Spotify to provide additional functionali
 - Synchronize your Fomo Player cart with Spotify playlists.
 - Listen to complete tracks on Spotify for a more in-depth preview.
 - Easily share your cart contents with other Spotify users.
+
+### 3. Multiple Previews and Search Links
+As Fomo Player combines information from various music services, it can provide multiple different previews for tracks. Some previews may even contain the whole track, allowing you to get a better understanding of the music. Additionally, if the listed tracks are not (yet) found on some services, Fomo Player provides search links to help you locate them. For sharing purposes and listening to complete tracks, a YouTube search link is also provided.
 
 ## Keyboard and Media Controls
 
