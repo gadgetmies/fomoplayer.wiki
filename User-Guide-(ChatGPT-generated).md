@@ -101,12 +101,12 @@ To follow artists, labels, and playlists, follow these steps:
 ## Social and Sharing Features
 
 ### 1. Cart Management
-Fomo Player's cart feature allows you to collect tracks and share them with others via a unique URL. You can manage cart sharing settings in the settings menu:
+Fomo Player's cart feature allows you to create an unlimited number of carts to store tracks for different purposes. The same track can be added to multiple carts. You can manage cart sharing settings in the settings menu:
 
 - Browse and preview tracks.
 - Click the "Add to Cart" button for tracks you want to save.
-- Create a cart with your selected tracks.
-- Share the cart with friends or collaborators using the provided URL.
+- Create multiple carts for various purposes.
+- Share the contents of your carts with friends or collaborators using unique URLs.
 
 ### 2. Spotify Integration
 Fomo Player seamlessly integrates with Spotify to provide additional functionality. You can manage cart synchronization with Spotify playlists in the settings:
