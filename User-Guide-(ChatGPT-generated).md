@@ -15,11 +15,12 @@
   - [Social and Sharing Features](#social-and-sharing-features)
   - [Keyboard and Media Controls](#keyboard-and-media-controls)
   - [Extending Fomo Player](#extending-fomo-player)
+  - [Google Chrome Extension](#google-chrome-extension)
   - [Open Source, Contributions, and Feedback](#open-source-contributions-and-feedback)
   - [Reporting Issues and Additional Links](#reporting-issues-and-additional-links)
 
 ## Introduction
-Fomo Player is an open-source music discovery service designed primarily for DJs. Its main purpose is to help users find newly released music that matches their preferences and make it easy to purchase those tracks. Fomo Player offers a secure login process via Google accounts and respects user privacy by minimizing the data fetched from Google.
+Fomo Player is an open-source music discovery service designed primarily for DJs. Its main purpose is to help users find newly released music that matches their preferences. Fomo Player offers a secure login process via Google accounts and respects user privacy by minimizing the data fetched from Google.
 
 ## Getting Started
 To get started with Fomo Player, follow these steps:
@@ -48,7 +49,7 @@ Fomo Player supports music from the following sources:
 You can easily access tracks from these sources within Fomo Player.
 
 ### 3. Track Matching
-Fomo Player intelligently matches tracks from different sources, reducing the number of tracks you need to sift through. Plus, you can easily purchase tracks from your preferred music store.
+Fomo Player intelligently matches tracks from different sources, reducing the number of tracks you need to sift through.
 
 ### 4. Relevance Sorting
 Fomo Player enhances your music discovery experience with relevance sorting. You can customize these preferences in the settings:
@@ -116,7 +117,7 @@ Fomo Player seamlessly integrates with Spotify to provide additional functionali
 - Easily share your cart contents with other Spotify users.
 
 ### 3. Multiple Previews and Search Links
-As Fomo Player combines information from various music services, it can provide multiple different previews for tracks. Some previews may even contain the whole track, allowing you to get a better understanding of the music. Additionally, if the listed tracks are not (yet) found on some services, Fomo Player provides search links to help you locate them. For sharing purposes and listening to complete tracks, a YouTube search link is also provided.
+As Fomo Player combines information from various music services, it can provide multiple different previews for tracks, including some that may contain the entire track. Additionally, if the listed tracks are not (yet) found on some services, Fomo Player provides search links to help you locate them. For sharing purposes and listening to complete tracks, a YouTube search link is also provided.
 
 ## Keyboard and Media Controls
 
@@ -129,6 +130,10 @@ One of the strengths of Fomo Player is its extensibility. It should be relativel
 Additionally, it might be possible to utilize generative AI, such as ChatGPT or other similar tools, for generating the logic required to extract information from new services.
 
 The transformations from store JSON to the JSON accepted by Fomo Player are currently done using the "partial.lenses" library. This library allows you to implement transformations in a relatively terse and declarative manner, making it easier to understand the transformation process. While the learning curve of this library might be slightly steep, it is worth it as the library can be a very powerful tool in transforming JavaScript objects.
+
+## Google Chrome Extension
+
+The Fomo Player codebase also contains a Google Chrome extension that enhances your music discovery experience. With this extension, you can send information about previously purchased tracks as well as tracks from any page on Beatport to Fomo Player. The extension also supports sending tracks from Bandcamp pages to Fomo Player, making it easier than ever to build your music library.
 
 ## Open Source, Contributions, and Feedback
 
